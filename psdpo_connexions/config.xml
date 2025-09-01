@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>psdpo_connexions</name>
+    <displayName><![CDATA[Optimisation des connexions]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <author><![CDATA[Thierry Laval]]></author>
+    <description><![CDATA[Optimisation des connexions PDO pour toute l'installation PrestaShop (PS8 et PS9)]]></description>
+    <tab><![CDATA[administration]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <bootstrap>1</bootstrap>
+    <confirmUninstall><![CDATA[Êtes-vous sûr de vouloir désinstaller ce module ?]]></confirmUninstall>
+    <ps_versions_compliancy>
+        <min><![CDATA[1.7.8.0]]></min>
+        <max><![CDATA[9.0.99]]></max>
+    </ps_versions_compliancy>
+</module>
