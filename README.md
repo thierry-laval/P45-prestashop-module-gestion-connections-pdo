@@ -176,4 +176,3 @@ Donnez une ⭐️ si ce projet vous plaît !
 </a>
 
 **[⬆ Retour en haut](#auteur)**  
->>>>>>> c45e092f64463c075c079b019f4018692166966e
