@@ -58,7 +58,7 @@ Il agit sur le **mécanisme de connexion unique PDO (`singleton`)** de PrestaSho
 
 * **Conformité RGPD :**
   * Le module intègre les hooks RGPD de PrestaShop.
-  * Une fonctionnalité optionnelle (désactivée par défaut) permet de notifier l'auteur lors de l'installation.
+  * Une option facultative permet de notifier l’auteur lors de l’installation (désactivée par défaut, nécessite un consentement explicite)
   * Une notice claire dans le back-office explique les données collectées (URL du site, email, etc.) et requiert un consentement explicite.
 
 * **Section Support & Dons :**
